@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Stopwatch</title>
+    <link rel="stylesheet" href="stopwatch.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stopwatch-container">
+        <h2>⏱️ ĐỒNG HỒ BẤM GIỜ</h2>
+        
+        <div class="display-screen">
+            <span id="minutes">00</span><span class="colon">:</span><span id="seconds">00</span><span class="colon">:</span><span id="milliseconds">00</span>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">
+                <span class="material-icons">play_arrow</span> Bắt đầu
+            </button>
+            <button id="stopBtn" class="btn btn-stop">
+                <span class="material-icons">pause</span> Tạm dừng
+            </button>
+            <button id="resetBtn" class="btn btn-reset">
+                <span class="material-icons">replay</span> Đặt lại
+            </button>
+        </div>
+        
+        <div class="laps-container">
+            <button id="lapBtn" class="btn btn-lap">
+                <span class="material-icons">flag</span> Lưu mốc
+            </button>
+            <ul id="lapsList"></ul>
+        </div>
+    </div>
+
+    <script src="stopwatch.js"></script>
+</body>
+</html>
